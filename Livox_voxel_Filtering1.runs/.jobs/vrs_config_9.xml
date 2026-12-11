@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="Livoxdesign_1_zynq_ultra_ps_e_0_0_synth_1" LaunchDir="F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/Livoxdesign_1_zynq_ultra_ps_e_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="Livoxdesign_1_smartconnect_0_0_synth_1" LaunchDir="F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/Livoxdesign_1_smartconnect_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="synth_1" LaunchDir="F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="Livoxdesign_1_zynq_ultra_ps_e_0_0_synth_1"/>
+		<Parent Id="Livoxdesign_1_smartconnect_0_0_synth_1"/>
+	</Run>
+	<Run Id="impl_1" LaunchDir="F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/impl_1" FlowId="Vivado_Implementation" FromStepId="init_design" ToStepId="write_bitstream">
+		<Parent Id="synth_1"/>
+		<Parent Id="Livoxdesign_1_zynq_ultra_ps_e_0_0_synth_1"/>
+		<Parent Id="Livoxdesign_1_smartconnect_0_0_synth_1"/>
+	</Run>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+	</Parameters>
+</Runs>
+

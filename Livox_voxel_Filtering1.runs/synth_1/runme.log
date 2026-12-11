@@ -1,0 +1,326 @@
+
+*** Running vivado
+    with args -log Livoxdesign_1_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Livoxdesign_1_wrapper.tcl
+
+
+
+****** Vivado v2022.1 (64-bit)
+  **** SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+  **** IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source Livoxdesign_1_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Livo-Lidar-Acce/Livox/solution1/impl/axix/repo'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Livo-Lidar-Acce/Livox/solution1/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Livo-Lidar-Acce/Livox/solution1/ip'.
+WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'd:/your/real/location/voxel_cov_axis/solution1/impl/ip'; Can't find the specified path.
+If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
+WARNING: [IP_Flow 19-2207] Repository 'd:/Livo-Lidar-Acce/Livox/solution1/impl/ip' already exists; ignoring attempt to add it again.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Livo-Lidar-Acce/Livox/solution1/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'G:/Vivado/2022.1/data/ip'.
+WARNING: [BD 41-1661] One or more IPs have been locked in the design 'Livoxdesign_1.bd'. Please run report_ip_status for more details and recommendations on how to fix this issue.
+List of locked IPs:
+Livoxdesign_1_voxel_cov_axis_0_0
+
+Command: read_checkpoint -auto_incremental -incremental F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.srcs/utils_1/imports/synth_1/Livoxdesign_1_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.srcs/utils_1/imports/synth_1/Livoxdesign_1_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Livoxdesign_1_wrapper -part xczu3eg-sfvc784-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu3eg'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu3eg'
+INFO: [Device 21-403] Loading part xczu3eg-sfvc784-2-e
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 64444
+WARNING: [Synth 8-9501] generate block is allowed only inside loop and conditional generate in SystemVerilog mode [G:/Vivado/2022.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:4023]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2070.352 ; gain = 317.895
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Livoxdesign_1_wrapper' [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/hdl/Livoxdesign_1_wrapper.v:12]
+INFO: [Synth 8-6157] synthesizing module 'Livoxdesign_1' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:12]
+INFO: [Synth 8-6157] synthesizing module 'Livoxdesign_1_axi_dma_0_1' [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_axi_dma_0_1_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'Livoxdesign_1_axi_dma_0_1' (0#1) [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_axi_dma_0_1_stub.v:5]
+WARNING: [Synth 8-7071] port 'mm2s_prmry_reset_out_n' of module 'Livoxdesign_1_axi_dma_0_1' is unconnected for instance 'axi_dma_Voxel_Filter' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:162]
+WARNING: [Synth 8-7071] port 's2mm_prmry_reset_out_n' of module 'Livoxdesign_1_axi_dma_0_1' is unconnected for instance 'axi_dma_Voxel_Filter' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:162]
+WARNING: [Synth 8-7071] port 'mm2s_introut' of module 'Livoxdesign_1_axi_dma_0_1' is unconnected for instance 'axi_dma_Voxel_Filter' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:162]
+WARNING: [Synth 8-7071] port 's2mm_introut' of module 'Livoxdesign_1_axi_dma_0_1' is unconnected for instance 'axi_dma_Voxel_Filter' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:162]
+WARNING: [Synth 8-7071] port 'axi_dma_tstvec' of module 'Livoxdesign_1_axi_dma_0_1' is unconnected for instance 'axi_dma_Voxel_Filter' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:162]
+WARNING: [Synth 8-7023] instance 'axi_dma_Voxel_Filter' of module 'Livoxdesign_1_axi_dma_0_1' has 64 connections declared, but only 59 given [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:162]
+INFO: [Synth 8-6157] synthesizing module 'Livoxdesign_1_ps8_0_axi_periph_1' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:493]
+INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_ZEXWMF' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:1027]
+INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_ZEXWMF' (0#1) [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:1027]
+INFO: [Synth 8-6157] synthesizing module 'm01_couplers_imp_1RHKLO3' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:1152]
+INFO: [Synth 8-6155] done synthesizing module 'm01_couplers_imp_1RHKLO3' (0#1) [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:1152]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_QQU7TK' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:1284]
+INFO: [Synth 8-6157] synthesizing module 'Livoxdesign_1_auto_pc_0' [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_auto_pc_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'Livoxdesign_1_auto_pc_0' (0#1) [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_auto_pc_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_QQU7TK' (0#1) [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:1284]
+INFO: [Synth 8-6157] synthesizing module 'Livoxdesign_1_xbar_0' [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_xbar_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'Livoxdesign_1_xbar_0' (0#1) [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_xbar_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'm_axi_awprot' of module 'Livoxdesign_1_xbar_0' is unconnected for instance 'xbar' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:986]
+WARNING: [Synth 8-7071] port 'm_axi_arprot' of module 'Livoxdesign_1_xbar_0' is unconnected for instance 'xbar' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:986]
+WARNING: [Synth 8-7023] instance 'xbar' of module 'Livoxdesign_1_xbar_0' has 40 connections declared, but only 38 given [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:986]
+INFO: [Synth 8-6155] done synthesizing module 'Livoxdesign_1_ps8_0_axi_periph_1' (0#1) [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:493]
+INFO: [Synth 8-6157] synthesizing module 'Livoxdesign_1_rst_ps8_0_99M_1' [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_rst_ps8_0_99M_1_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'Livoxdesign_1_rst_ps8_0_99M_1' (0#1) [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_rst_ps8_0_99M_1_stub.v:5]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'Livoxdesign_1_rst_ps8_0_99M_1' is unconnected for instance 'rst_ps8_0_99M' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:301]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'Livoxdesign_1_rst_ps8_0_99M_1' is unconnected for instance 'rst_ps8_0_99M' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:301]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'Livoxdesign_1_rst_ps8_0_99M_1' is unconnected for instance 'rst_ps8_0_99M' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:301]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'Livoxdesign_1_rst_ps8_0_99M_1' is unconnected for instance 'rst_ps8_0_99M' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:301]
+WARNING: [Synth 8-7023] instance 'rst_ps8_0_99M' of module 'Livoxdesign_1_rst_ps8_0_99M_1' has 10 connections declared, but only 6 given [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:301]
+INFO: [Synth 8-6157] synthesizing module 'Livoxdesign_1_smartconnect_0_0' [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_smartconnect_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'Livoxdesign_1_smartconnect_0_0' (0#1) [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_smartconnect_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'Livoxdesign_1_voxel_cov_axis_0_0' [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_voxel_cov_axis_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'Livoxdesign_1_voxel_cov_axis_0_0' (0#1) [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_voxel_cov_axis_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'Livoxdesign_1_voxel_cov_axis_0_0' is unconnected for instance 'voxel_cov_axis_0' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:377]
+WARNING: [Synth 8-7071] port 'out_stream_TDEST' of module 'Livoxdesign_1_voxel_cov_axis_0_0' is unconnected for instance 'voxel_cov_axis_0' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:377]
+WARNING: [Synth 8-7071] port 'out_stream_TSTRB' of module 'Livoxdesign_1_voxel_cov_axis_0_0' is unconnected for instance 'voxel_cov_axis_0' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:377]
+WARNING: [Synth 8-7071] port 'out_stream_TUSER' of module 'Livoxdesign_1_voxel_cov_axis_0_0' is unconnected for instance 'voxel_cov_axis_0' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:377]
+WARNING: [Synth 8-7071] port 'out_stream_TID' of module 'Livoxdesign_1_voxel_cov_axis_0_0' is unconnected for instance 'voxel_cov_axis_0' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:377]
+WARNING: [Synth 8-7023] instance 'voxel_cov_axis_0' of module 'Livoxdesign_1_voxel_cov_axis_0_0' has 38 connections declared, but only 33 given [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:377]
+INFO: [Synth 8-6157] synthesizing module 'Livoxdesign_1_zynq_ultra_ps_e_0_0' [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_zynq_ultra_ps_e_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'Livoxdesign_1_zynq_ultra_ps_e_0_0' (0#1) [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/.Xil/Vivado-3252-Charles_Clarke/realtime/Livoxdesign_1_zynq_ultra_ps_e_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'maxigp2_awuser' of module 'Livoxdesign_1_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:411]
+WARNING: [Synth 8-7071] port 'maxigp2_aruser' of module 'Livoxdesign_1_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:411]
+WARNING: [Synth 8-7071] port 'saxigp2_bid' of module 'Livoxdesign_1_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:411]
+WARNING: [Synth 8-7071] port 'saxigp2_rid' of module 'Livoxdesign_1_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:411]
+WARNING: [Synth 8-7023] instance 'zynq_ultra_ps_e_0' of module 'Livoxdesign_1_zynq_ultra_ps_e_0_0' has 83 connections declared, but only 79 given [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:411]
+INFO: [Synth 8-6155] done synthesizing module 'Livoxdesign_1' (0#1) [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/synth/Livoxdesign_1.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'Livoxdesign_1_wrapper' (0#1) [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/hdl/Livoxdesign_1_wrapper.v:12]
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_QQU7TK is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_QQU7TK is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m01_couplers_imp_1RHKLO3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m01_couplers_imp_1RHKLO3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m01_couplers_imp_1RHKLO3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m01_couplers_imp_1RHKLO3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_ZEXWMF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_ZEXWMF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m00_couplers_imp_ZEXWMF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m00_couplers_imp_ZEXWMF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2160.219 ; gain = 407.762
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2178.121 ; gain = 425.664
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2178.121 ; gain = 425.664
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 2178.121 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_zynq_ultra_ps_e_0_0/Livoxdesign_1_zynq_ultra_ps_e_0_0/Livoxdesign_1_zynq_ultra_ps_e_0_0_in_context.xdc] for cell 'Livoxdesign_1_i/zynq_ultra_ps_e_0'
+Finished Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_zynq_ultra_ps_e_0_0/Livoxdesign_1_zynq_ultra_ps_e_0_0/Livoxdesign_1_zynq_ultra_ps_e_0_0_in_context.xdc] for cell 'Livoxdesign_1_i/zynq_ultra_ps_e_0'
+Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_axi_dma_0_1/Livoxdesign_1_axi_dma_0_1/Livoxdesign_1_axi_dma_0_1_in_context.xdc] for cell 'Livoxdesign_1_i/axi_dma_Voxel_Filter'
+Finished Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_axi_dma_0_1/Livoxdesign_1_axi_dma_0_1/Livoxdesign_1_axi_dma_0_1_in_context.xdc] for cell 'Livoxdesign_1_i/axi_dma_Voxel_Filter'
+Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_xbar_0/Livoxdesign_1_xbar_0/Livoxdesign_1_xbar_0_in_context.xdc] for cell 'Livoxdesign_1_i/ps8_0_axi_periph/xbar'
+Finished Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_xbar_0/Livoxdesign_1_xbar_0/Livoxdesign_1_xbar_0_in_context.xdc] for cell 'Livoxdesign_1_i/ps8_0_axi_periph/xbar'
+Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_auto_pc_0/Livoxdesign_1_auto_pc_0/Livoxdesign_1_auto_pc_0_in_context.xdc] for cell 'Livoxdesign_1_i/ps8_0_axi_periph/s00_couplers/auto_pc'
+Finished Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_auto_pc_0/Livoxdesign_1_auto_pc_0/Livoxdesign_1_auto_pc_0_in_context.xdc] for cell 'Livoxdesign_1_i/ps8_0_axi_periph/s00_couplers/auto_pc'
+Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_rst_ps8_0_99M_1/Livoxdesign_1_rst_ps8_0_99M_1/Livoxdesign_1_rst_ps8_0_99M_1_in_context.xdc] for cell 'Livoxdesign_1_i/rst_ps8_0_99M'
+Finished Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_rst_ps8_0_99M_1/Livoxdesign_1_rst_ps8_0_99M_1/Livoxdesign_1_rst_ps8_0_99M_1_in_context.xdc] for cell 'Livoxdesign_1_i/rst_ps8_0_99M'
+Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_smartconnect_0_0/Livoxdesign_1_smartconnect_0_0/Livoxdesign_1_smartconnect_0_0_in_context.xdc] for cell 'Livoxdesign_1_i/smartconnect_0'
+Finished Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_smartconnect_0_0/Livoxdesign_1_smartconnect_0_0/Livoxdesign_1_smartconnect_0_0_in_context.xdc] for cell 'Livoxdesign_1_i/smartconnect_0'
+Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_voxel_cov_axis_0_0/Livoxdesign_1_voxel_cov_axis_0_0/Livoxdesign_1_voxel_cov_axis_0_0_in_context.xdc] for cell 'Livoxdesign_1_i/voxel_cov_axis_0'
+Finished Parsing XDC File [f:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.gen/sources_1/bd/Livoxdesign_1/ip/Livoxdesign_1_voxel_cov_axis_0_0/Livoxdesign_1_voxel_cov_axis_0_0/Livoxdesign_1_voxel_cov_axis_0_0_in_context.xdc] for cell 'Livoxdesign_1_i/voxel_cov_axis_0'
+Parsing XDC File [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2207.500 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2207.500 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2207.500 ; gain = 455.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu3eg-sfvc784-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2207.500 ; gain = 455.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for Livoxdesign_1_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Livoxdesign_1_i/zynq_ultra_ps_e_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Livoxdesign_1_i/axi_dma_Voxel_Filter. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Livoxdesign_1_i/ps8_0_axi_periph/xbar. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Livoxdesign_1_i/ps8_0_axi_periph/s00_couplers/auto_pc. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Livoxdesign_1_i/ps8_0_axi_periph. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Livoxdesign_1_i/rst_ps8_0_99M. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Livoxdesign_1_i/smartconnect_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for Livoxdesign_1_i/voxel_cov_axis_0. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2207.500 ; gain = 455.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 2207.500 ; gain = 455.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 360 (col length:72)
+BRAMs: 432 (col length: RAMB18 72 RAMB36 36)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port M00_ACLK in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module Livoxdesign_1_ps8_0_axi_periph_1 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2207.500 ; gain = 455.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:37 ; elapsed = 00:00:40 . Memory (MB): peak = 2713.836 ; gain = 961.379
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:37 ; elapsed = 00:00:40 . Memory (MB): peak = 2713.836 ; gain = 961.379
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:37 ; elapsed = 00:00:40 . Memory (MB): peak = 2733.480 ; gain = 981.023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 2739.266 ; gain = 986.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 2739.266 ; gain = 986.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 2739.266 ; gain = 986.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 2739.266 ; gain = 986.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 2739.266 ; gain = 986.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 2739.266 ; gain = 986.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+----------------------------------+----------+
+|      |BlackBox name                     |Instances |
++------+----------------------------------+----------+
+|1     |Livoxdesign_1_xbar_0              |         1|
+|2     |Livoxdesign_1_auto_pc_0           |         1|
+|3     |Livoxdesign_1_axi_dma_0_1         |         1|
+|4     |Livoxdesign_1_rst_ps8_0_99M_1     |         1|
+|5     |Livoxdesign_1_smartconnect_0_0    |         1|
+|6     |Livoxdesign_1_voxel_cov_axis_0_0  |         1|
+|7     |Livoxdesign_1_zynq_ultra_ps_e_0_0 |         1|
++------+----------------------------------+----------+
+
+Report Cell Usage: 
++------+--------------------------------+------+
+|      |Cell                            |Count |
++------+--------------------------------+------+
+|1     |Livoxdesign_1_auto_pc           |     1|
+|2     |Livoxdesign_1_axi_dma_0         |     1|
+|3     |Livoxdesign_1_rst_ps8_0_99M     |     1|
+|4     |Livoxdesign_1_smartconnect_0    |     1|
+|5     |Livoxdesign_1_voxel_cov_axis_0  |     1|
+|6     |Livoxdesign_1_xbar              |     1|
+|7     |Livoxdesign_1_zynq_ultra_ps_e_0 |     1|
++------+--------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 2739.266 ; gain = 986.809
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:27 ; elapsed = 00:00:38 . Memory (MB): peak = 2739.266 ; gain = 957.430
+Synthesis Optimization Complete : Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 2739.266 ; gain = 986.809
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 2739.266 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2780.410 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: 2e4a0ee9
+INFO: [Common 17-83] Releasing license: Synthesis
+51 Infos, 52 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:49 ; elapsed = 00:00:55 . Memory (MB): peak = 2785.406 ; gain = 1107.824
+INFO: [Common 17-1381] The checkpoint 'F:/Livox_voxel_Filtering1/Livox_voxel_Filtering1.runs/synth_1/Livoxdesign_1_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file Livoxdesign_1_wrapper_utilization_synth.rpt -pb Livoxdesign_1_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec  3 03:27:18 2026...

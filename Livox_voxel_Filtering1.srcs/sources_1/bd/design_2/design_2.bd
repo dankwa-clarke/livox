@@ -1,0 +1,24 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x0",
+      "device": "xczu3eg-sfvc784-2-e",
+      "gen_directory": "../../../../Livox_voxel_Filtering1.gen/sources_1/bd/design_2",
+      "name": "design_2",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2022.1"
+    },
+    "design_tree": {
+      "voxel_filter_axis_0": ""
+    },
+    "components": {
+      "voxel_filter_axis_0": {
+        "vlnv": "xilinx.com:hls:voxel_filter_axis:1.0",
+        "xci_name": "design_2_voxel_filter_axis_0_0",
+        "xci_path": "ip\\design_2_voxel_filter_axis_0_0\\design_2_voxel_filter_axis_0_0.xci",
+        "inst_hier_path": "voxel_filter_axis_0"
+      }
+    }
+  }
+}
